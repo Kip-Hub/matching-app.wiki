@@ -31,6 +31,7 @@ Wanneer ik zoek naar andere gebruikers, wil ik kunnen filteren op belangrijke fa
 -
 
 ### Wireframe
+Simpele wireframes van het filteren, en de een gevonden resultaat
 ![](https://i.imgur.com/W2b0dwC.png)
 
 
