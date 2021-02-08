@@ -20,9 +20,6 @@ De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om z
 
 - Wanneer ik op zoek ben naar andere gebruikers, wil ik kunnen zien of een persoon bijv. een +1(iemand waar hij/zij al mee speelt) heeft, zodat het makkelijker is om een team te vullen.
 
-De job story die mij het meest interessant lijkt om uit te werken is de 1e:  
-Wanneer ik zoek naar andere gebruikers, wil ik kunnen filteren op belangrijke factoren bijv. welke games zij spelen, wat hun rank/niveau is, zodat ik weet wie het beste past bij wat ik zoek voor mijn team.
-
 
 ### Requirement list
 
