@@ -35,13 +35,13 @@ Simpele wireframes van het filteren, en de een gevonden resultaat
 # Front-end - theorie
 
 
-### Chapter 4: Data Structures: Objects and Arrays
+## Chapter 4: Data Structures: Objects and Arrays
 ~300 woorden
 
-### Chapter 13: JavaScript And The Browser
+## Chapter 13: JavaScript And The Browser
 ~300 woorden
 
-### Chapter 14: The Document Object Model
+## Chapter 14: The Document Object Model
 ~300 woorden
 
 
