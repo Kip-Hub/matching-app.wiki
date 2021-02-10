@@ -9,3 +9,5 @@
 
 **Chapter 14: The Document Object Model**
 ~300 woorden
+
+## Progressive Enhancement Findings
