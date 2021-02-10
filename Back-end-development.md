@@ -3,6 +3,7 @@
 **Tutorial.sh code:** S2lwLUh1Ygo=
 
 **How does require work under the hood?**
+
 Uitleg
 
 **What's the difference between dependencies and devDependencies?**
