@@ -1,6 +1,4 @@
-# Project-tech - Concept
-
-## **Week 1**
+# **Week 1**
 
 Het concept waar ik aan zat te denken is een matching app waarmee je personen kunt vinden die dezelfde games spelen als jij. Voor veel games heb je vaak een team nodig van een x aantal personen (vaak 4 of 5). Als je met minder speelt krijg je altijd "randoms" in je team die:
 - Er niks van bakken
@@ -22,7 +20,6 @@ De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om z
 
 - Wanneer ik op zoek ben naar andere gebruikers, wil ik kunnen zien of een persoon bijv. een +1(iemand waar hij/zij al mee speelt) heeft, zodat het makkelijker is om een team te vullen.
 
-
 ### Requirement list
 
 - Er moet gefilterd kunnen worden.
@@ -30,5 +27,6 @@ De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om z
 -
 
 ### Wireframe
+
 Simpele wireframes van het filteren, en de een gevonden resultaat
 ![](https://i.imgur.com/W2b0dwC.png)
