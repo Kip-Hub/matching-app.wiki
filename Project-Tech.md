@@ -1,6 +1,6 @@
 # Project-tech - Concept
 
-**## Week 1 **
+** Week 1 **
 
 Het concept waar ik aan zat te denken is een matching app waarmee je personen kunt vinden die dezelfde games spelen als jij. Voor veel games heb je vaak een team nodig van een x aantal personen (vaak 4 of 5). Als je met minder speelt krijg je altijd "randoms" in je team die:
 - Er niks van bakken
