@@ -73,12 +73,12 @@ Een HTML bestand bestaat eigenlijk uit blokken die in elkaar genest zitten, en o
 **Wijzigingen maken in de DOM**
 
 Vrijwel alles aan de DOM structuur kan veranderd worden door Javascript te gebruiken. 
-Voorbeeld: 
-Een HTML bestand kan een `<h1>` tag hebben waar tekst in staat, bijvoorbeeld: 
-`<h1>Titel van de tekst</h1>` 
-Vervolgens kan deze `<h1>` tag in Javascript geselecteerd worden met:  
-`var h1 = document.querySelector('h1')` 
-Daarna kan die variabele gebruikt worden om de tekst van de `<h1>` tag te veranderen, en dus de DOM te manipuleren 
+Voorbeeld:  
+Een HTML bestand kan een `<h1>` tag hebben waar tekst in staat, bijvoorbeeld:  
+`<h1>Titel van de tekst</h1>`  
+Vervolgens kan deze `<h1>` tag in Javascript geselecteerd worden met:   
+`var h1 = document.querySelector('h1')`     
+Daarna kan die variabele gebruikt worden om de tekst van de `<h1>` tag te veranderen, en dus de DOM te manipuleren  
 `h1.textContent =  'Nieuwe titel';` 
 
 
