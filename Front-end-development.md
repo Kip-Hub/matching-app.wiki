@@ -64,7 +64,27 @@ Om in HTML gebruik te maken van Javascript kan de `<script>` tag gebruikt worden
 `<script>alert("Hello world!");</script>`  
 
 
-## Chapter 14: The Document Object Model**
+## Chapter 14: The Document Object Model
+
+**Document Structuur**
+
+Een HTML bestand bestaat eigenlijk uit blokken die in elkaar genest zitten, en op die manier een structuur creëren. Neem als voorbeeld de `<body>` tag, deze kan om een `<article>` heenzitten, en in het article blok kunnen dan weer `<p>` tags zitten die de paragraven van de tekst structuur geven, zo zitten er verschillende blokken met inhoud in een HTML bestand, die als geheel bepalen hoe de structuur van de pagina is.  
+
+**Wijzigingen maken in de DOM**
+
+Vrijwel alles aan de DOM structuur kan veranderd worden door Javascript te gebruiken. 
+Voorbeeld: 
+Een HTML bestand kan een `<h1>` tag hebben waar tekst in staat, bijvoorbeeld: 
+`<h1>Titel van de tekst</h1>` 
+Vervolgens kan deze `<h1>` tag in Javascript geselecteerd worden met:  
+`var h1 = document.querySelector('h1')` 
+Daarna kan die variabele gebruikt worden om de tekst van de `<h1>` tag te veranderen, en dus de DOM te manipuleren 
+`h1.textContent =  'Nieuwe titel';` 
+
+
+
+
+
 
 
 ## Progressive Enhancement Findings
