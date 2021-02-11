@@ -41,10 +41,30 @@ Het math object is eigenlijk een verzameling van een aantal functies. Math is no
 
 Json is een bestandtype wat het makkelijk maakt om data op te slaan en te delen met anderen, omdat de data geserialiseerd is. Json lijkt erg op hoe arrays en objecten er in JS uitzien. Het enige grote verschil is dat om elke property dubbele quotes (`""`) heen moeten.
 
-## Chapter 13: JavaScript And The Browser**
-~300 Woorden
+## Chapter 13: JavaScript And The Browser
+
+**Het web**
+
+Een netwerk protocol beschrijft de manier van communicatie die plaatsvindt op dat netwerk. Er zijn allerlei verschillende protocols, sommige zijn er voor het zenden of ontvangen van email, of het delen van bestanden, maar ook voor de wat minder prettige doeleinden (zoals het overnemen van een geinfecteerde computer)  
+Een goed voorbeeld van zo'n netwerk protocol is Hypertext Transfer Protocol (HTTP), dit dient ervoor om pakketjes met informatie op te halen (bijv. websites). Een HTTP request kan er zo uitzien:  
+`GET /index.html HTTP/1.1`  
+
+Het proces wat zorgt dat de pakketjes op de juiste volgorde, en op de correcte bestemming komen is erg complex en brengt de nodige problemen met zich mee. Het Transmission Control Protocol (TCP) bevat een oplossing voor deze problemen, elk systeem wat verbonden is met het internet kunnen er namelijk mee overweg. Het idee is dat de ontvangende computer moet "luisteren" naar de zendende computer voordat de communicatie plaatsvindt, dit werkt door het gebruik van ports (de nummers van die "listeners")
+
+Het World Wide Web is een verzameling van de eerder genoemde protocols. Het woord Web in de naam verwijst naar het feit dat de pagina's verbonden zijn aan elkaar, en een gebruiker er op die manier doorheen kan "bewegen". Alles wat nodig is om een deel uit te maken van het web, is een systeem wat verbonden is met het internet en wat luistert naar port 80, zodat andere computers documenten kunnen opvragen.
+
+Elk document op het web heeft een eigen Uniform Resource Locator (URL), deze ziet er als volgt uit:  
+`http://eloquentjavascript.net/13_browser.html`  
+Het eerste deel van de URL toont dat het gebruik maakt van het HTTP protocol. Daarna volgt de server waar de documenten van opgevraagd worden. Tot slot volgt een string die naar het specifieke bestand wat we zoeken verwijst.
+
+**HTML en Javascript**
+
+Hypertext Markup Language is het bestandsformaat wat gebruik wordt voor web-pagina's, een HTML bestand bevat zowel tekst, als ook tags die de structuur rond de tekst beïnvloeden. HTML bestanden hebben een head, en een body. De head bevat informatie over het document, en de body bevat de inhoud van het document zelf. 
+Om in HTML gebruik te maken van Javascript kan de `<script>` tag gebruikt worden, zodra de browser de HTML leest en deze tag tegenkomt zal hetgeen wat er in staat uitgevoerd worden.  
+`<script>alert("Hello world!");</script>`  
+
 
 ## Chapter 14: The Document Object Model**
-~300 woorden
+
 
 ## Progressive Enhancement Findings
