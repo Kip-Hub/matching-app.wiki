@@ -106,4 +106,8 @@ Foster Interactive. (2012, 9 maart). Progressive Enhancement - A Technique For B
 
 **Afbeelding**
 
-Foster, A. (2012). Progressive Enhancement - A Technique For Building Future Friendly Websites [Visualisatie]. https://fosterinteractive.com. Geraadpleegd van https://fosterinteractive.com/blog/progressive-enhancement-a-technique-for-building-future-friendly-websites
+Foster, A. (2012). Progressive Enhancement - A Technique For Building Future Friendly Websites [Visualisatie]. https://fosterinteractive.com. Geraadpleegd van https://fosterinteractive.com/blog/progressive-enhancement-a-technique-for-building-future-friendly-websites      
+
+
+
+# Week 2
