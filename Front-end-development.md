@@ -105,3 +105,80 @@ Daarna kan die variabele gebruikt worden om de tekst van de `<h1>` tag te verand
 
 
 # Week 2
+
+## Chapter 15: Handling Events
+
+**Event handlers**  
+
+Een event handler is een systeem wat een trigger op een object afwacht, dit kan bijvoorbeeld het indrukken van een button zijn. Het is bij oudere systemen gebruikelijk om constant de state van de key uit te lezen. Een betere oplossing hiervoor is het systeem een een notificatie te laten geven wanneer er een actie wordt uitgevoerd.  
+
+```
+<p>Click this document to activate the handler.</p>
+<script>
+  window.addEventListener("click", () => {
+    console.log("You knocked?");
+  });
+</script>
+```    
+
+**Events and dom nodes**  
+
+Je kunt een node direct een handler toewijzen (bijv. onclick), maar op die manier kan een node maar 1 handler hebben. addEventListener laat je een groter aantal van handlers aan een element toewijzen. Een event kan ook verwijderd worden door de removeEventListener te gebruiken.    
+
+```
+button.addEventListener("click", () => {
+    console.log("Button clicked.");
+  });
+```   
+  
+**Event objects**   
+
+Event handler functies hebben ook een argument, namelijk het event object. Dit object bevat informatie over het event zelf. Bij een knop is dit bijvoorbeeld de event.button property.   
+
+**Default actions**
+
+Veel events hebben een standaard actie die erop volgd, bij het klikken op een link is dat bijvoorbeeld dat je naar een pagina word gestuurd, of als je de pijl naar beneden toets indrukt, zal de browser naar beneden scrollen. Bij de meeste soorten events geldt dat de event handler aangeroepen moet worden voordat de standaard actie uitgevoerd wordt. Een andere mogelijkheid is het gebruiken van de `preventDefault` method.   
+`event.preventDefault();`
+
+**Mouse motion**
+
+Elke keer dat de cursor verplaatst wordt er een `mousemove` event aangeroepen, dit event kan gebruikt worden om de exacte locatie van de cursor op het scherm te achterhalen. Dit kan handig zijn bij mouse-dragging functies. 
+
+**Debouncing**
+
+Sommige events die vaak dezelfde events uitvoeren in een korte tijd (bijvoorbeeld mousemove), kunnen ervoor zorgen dat de interactie met de website traag aan gaat voelen omdat de handler constant of lang bezig is. `setTimeout` helpt dit te verhelpen zodat een event niet te vaak wordt aangeroepen. Dit principe heet _debouncing_  
+
+```
+textarea.addEventListener("input", () => {
+    clearTimeout(timeout);
+    timeout = setTimeout(() => console.log("Typed!"), 500);
+  });
+```
+
+## Chapter 18: HTTP and Forms
+
+**The protocol**
+
+De informatie die een gebruiker stuurt naar de server wordt een _request_ genoemd. Er zijn verschillende soorten requests waar de server mee om kan gaan, dit zijn: `GET` om een document op te halen, `DELETE` om een document te verwijderen, `PUT` om een document aan te maken, of te verplaatsen, en `POST` om informatie naar de server te sturen. Afhankelijk van de request stuurt de server een response terug, deze kan er als volgt uitzien.
+
+```
+HTTP/1.1 200 OK
+Content-Length: 65585
+Content-Type: text/html
+Last-Modified: Mon, 08 Jan 2018 10:29:45 GMT
+```
+
+
+**Fetch**
+
+Fetch is de naam voor de (vrij nieuwe) interface waardoor browser javascript HTTP requests kan maken. Wanneer fetch word aangeroepen, returned het een object wat informatie bevat over de response van de server, zoals bijvoorbeeld de status code en de headers. 
+
+**HTTP sandboxing**
+
+Het maken van HTTP requests in een web pagina script, brengt de nodige veiligheidsproblemen met zich mee. Degene die het schrijft kan namelijk hele andere bedoelingen hebben dan degene die het runt. Daarom beschermen browsers ons door scripts die HTTP requests maken naar een anders domein, te blokkeren. Deze beveiliging kan echter erg vervelend zijn tijdens het programmeren, om alsnog gebruik te maken van meerdere andere domeinen kan de volgende regel toegevoegd worden in de header.   
+`Access-Control-Allow-Origin: *`
+
+
+**Security and HTTPS**
+
+De weg die data op het internet aflegd om tot de eindbestemming te komen is erg lang, en zelfs gevaarlijk. De verschillende netwerken waar de data gebruik van maakt kan de data onderweg inspecteren, of zelfs wijzigen. Om dit te voorkomen, en gevoelige data zoals bijvoorbeeld wachtwoorden, emails of bankgegevens te beschermen kan het HTTPS protocol gebruikt worden.
