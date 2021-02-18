@@ -182,3 +182,7 @@ Het maken van HTTP requests in een web pagina script, brengt de nodige veilighei
 **Security and HTTPS**
 
 De weg die data op het internet aflegd om tot de eindbestemming te komen is erg lang, en zelfs gevaarlijk. De verschillende netwerken waar de data gebruik van maakt kan de data onderweg inspecteren, of zelfs wijzigen. Om dit te voorkomen, en gevoelige data zoals bijvoorbeeld wachtwoorden, emails of bankgegevens te beschermen kan het HTTPS protocol gebruikt worden.
+
+## Codeplan homepage
+
+![codeplan homepage](https://imgur.com/f2LAm1c)
