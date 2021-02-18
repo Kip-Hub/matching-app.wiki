@@ -185,4 +185,4 @@ De weg die data op het internet aflegd om tot de eindbestemming te komen is erg 
 
 ## Codeplan homepage
 
-![codeplan homepage](https://imgur.com/f2LAm1c)
+![codeplan homepage](https://i.imgur.com/f2LAm1c.png)
