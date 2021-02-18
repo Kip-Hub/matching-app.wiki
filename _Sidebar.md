@@ -2,5 +2,13 @@
 * [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
 
 ## Front-end development
+* [Progressive enhancement findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#progressive-enhancement-findings)
+* [Chapter 4 - Data structures, objects and arrays](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-4-data-structures-objects-and-arrays)
+* [Chapter 13 - Javascript and the browser](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-13-javascript-and-the-browser)
+* [Chapter 14 - The document object model](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-14-the-document-object-model)
+* [Chapter 15 - Handing events](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-15-handling-events)
+* [Chapter 18 - HTTP and forms](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-18-http-and-forms)
 
 ## Project Tech
+* [Concept - Job stories, requirements & wireframe](https://github.com/Kip-Hub/matching-app/wiki/Project-Tech#week-1)
+* [Codeplan](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#codeplan-homepage)
