@@ -1,5 +1,7 @@
 # **Week 1**
 
+## Concept
+
 Het concept waar ik aan zat te denken is een matching app waarmee je personen kunt vinden die dezelfde games spelen als jij. Voor veel games heb je vaak een team nodig van een x aantal personen (vaak 4 of 5). Als je met minder speelt krijg je altijd "randoms" in je team die:
 - Er niks van bakken
 - Geen woord Engels/Nederlands spreken
@@ -30,3 +32,8 @@ De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om z
 
 Simpele wireframes van het filteren, en de een gevonden resultaat
 ![](https://i.imgur.com/W2b0dwC.png)
+
+
+# **Week 3**
+
+## The world of development tooling
