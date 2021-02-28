@@ -12,3 +12,4 @@
 ## Project Tech
 * [Concept - Job stories, requirements & wireframe](https://github.com/Kip-Hub/matching-app/wiki/Project-Tech#week-1)
 * [Codeplan](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#codeplan-homepage)
+* [Development tooling research](https://github.com/Kip-Hub/matching-app/wiki/Project-Tech#the-world-of-development-tooling)
