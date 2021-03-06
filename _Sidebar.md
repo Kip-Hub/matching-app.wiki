@@ -1,8 +1,10 @@
 ## Back-end development
 * [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
 
-## Front-end development
-* [Progressive enhancement findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#progressive-enhancement-findings)
+## Front-end development - Findings
+* [Progressive enhancement findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#progressive-enhancement-findings)
+
+## Front-end development - Chapter summaries
 * [Chapter 4 - Data structures, objects and arrays](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-4-data-structures-objects-and-arrays)
 * [Chapter 13 - Javascript and the browser](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-13-javascript-and-the-browser)
 * [Chapter 14 - The document object model](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-14-the-document-object-model)
