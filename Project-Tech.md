@@ -12,7 +12,7 @@ De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om z
 
 ### Job stories
 
-- Wanneer ik zoek naar andere gebruikers, wil ik kunnen filteren op belangrijke factoren bijv. welke games zij spelen, wat hun rank/niveau is, zodat ik weet wie het beste past bij wat ik zoek voor mijn team.
+**- Wanneer ik zoek naar andere gebruikers, wil ik kunnen filteren op belangrijke factoren bijv. welke games zij spelen, wat hun rank/niveau is, zodat ik weet wie het beste past bij wat ik zoek voor mijn team.**
 
 - Wanneer ik gebruik maak van de app, wil ik mijn voorkeuren en factoren kunnen aanpassen in mijn eigen profiel, zodat anderen mij aan de hand van die filters kunnen vinden.
 
