@@ -1,5 +1,3 @@
-# Javascript context findings
-
 ## Global context
 
 Context in Javascript verwijst altijd naar de waarde van `this`, maar `this` kan een verschillende waarde hebben afhankelijk van waar het zich bevindt in de code.
