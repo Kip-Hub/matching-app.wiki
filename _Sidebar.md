@@ -1,7 +1,7 @@
 ## Back-end development
 * [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
 
-## Front-end development - Findings
+## Front-end development - Theory
 * [Progressive enhancement findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#progressive-enhancement-findings)
 * [Javascript scope findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-scope-findings)
 * [Javascript context findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-context-findings)
