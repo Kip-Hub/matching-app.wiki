@@ -40,6 +40,5 @@ console.log(f2() === undefined);
 // => True
 ```
 
-
-
 ### Bronnenlijst
+Witkowski, M. (2020, 16 januari). The many faces of `this` in javascript - Pragmatists. Geraadpleegd op 8 maart 2021, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
