@@ -3,6 +3,10 @@
 
 ## Front-end development - Theory findings
 * [Progressive enhancement](https://github.com/Kip-Hub/matching-app/wiki/Progressive-Enhancement-Findings)
+* [Javascript Context](https://github.com/Kip-Hub/matching-app/wiki/Javascript-context-findings)
+* [Javascript Scope](https://github.com/Kip-Hub/matching-app/wiki/Javascript-scope-findings)
+* [Javascript Closures](https://github.com/Kip-Hub/matching-app/wiki/Javascript-closures-findings)
+* [Javascript Hoisting](https://github.com/Kip-Hub/matching-app/wiki/Javascript-hoisting-findings)
 
 ## Front-end development - Chapter summaries
 * [Chapter 4 - Data structures, objects and arrays](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-4-data-structures-objects-and-arrays)
