@@ -2,7 +2,7 @@
 * [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
 
 ## Front-end development - Theory findings
-* [Progressive enhancement](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#progressive-enhancement-findings)
+* [Progressive enhancement](https://github.com/Kip-Hub/matching-app/wiki/Progressive-Enhancement-Findings)
 
 ## Front-end development - Chapter summaries
 * [Chapter 4 - Data structures, objects and arrays](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-4-data-structures-objects-and-arrays)
