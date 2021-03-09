@@ -1,6 +1,3 @@
-## Back-end development
-* [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
-
 ## Front-end development - Theory findings
 * [Progressive enhancement](https://github.com/Kip-Hub/matching-app/wiki/Progressive-Enhancement-Findings)
 * [Javascript Context](https://github.com/Kip-Hub/matching-app/wiki/Javascript-context-findings)
@@ -14,6 +11,9 @@
 * [Chapter 14 - The document object model](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-14-the-document-object-model)
 * [Chapter 15 - Handing events](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-15-handling-events)
 * [Chapter 18 - HTTP and forms](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-18-http-and-forms)
+
+## Back-end development
+* [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
 
 ## Project Tech
 * [Concept - Job stories, requirements & wireframe](https://github.com/Kip-Hub/matching-app/wiki/Project-Tech#week-1)
