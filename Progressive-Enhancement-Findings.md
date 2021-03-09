@@ -1,5 +1,3 @@
-# Progressive Enhancement Findings
-
 Het feit dat er zo veel verschillende computers en mobiele telefoons gebruikt worden tegenwoordig, heeft een uitdaging als gevolg voor ontwerpers. Hoe maak je maximaal gebruik van de meest geavanceerde of moderne features op een systeem, zonder dat de gebruikers met oudere toestellen daar nadelen van ondervinden?
 
 Het idee van Progressive Enhancement is dat je aan de hand van wat voor toestel de gebruiker heeft een andere versie van je product toont.  
