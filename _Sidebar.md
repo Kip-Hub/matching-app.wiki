@@ -1,12 +1,12 @@
 ## Back-end development
 * [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
 
-## Front-end development - Theory
-* [Progressive enhancement findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#progressive-enhancement-findings)
-* [Javascript scope findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-scope-findings)
-* [Javascript context findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-context-findings)
-* [Javascript closure findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-closure-findings)
-* [Javascript hoisting findings](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-hoisting-findings)
+## Front-end development - Theory findings
+* [Progressive enhancement](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#progressive-enhancement-findings)
+* [Javascript scope](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-scope-findings)
+* [Javascript context](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-context-findings)
+* [Javascript closure](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-closure-findings)
+* [Javascript hoisting](https://github.com/Kip-Hub/matching-app/wiki/Front-end-Findings#javascript-hoisting-findings)
 
 ## Front-end development - Chapter summaries
 * [Chapter 4 - Data structures, objects and arrays](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-4-data-structures-objects-and-arrays)
