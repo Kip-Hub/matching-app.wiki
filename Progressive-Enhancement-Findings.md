@@ -1,5 +1,3 @@
-# Progressive Enhancement Findings
-
 Het feit dat er zo veel verschillende computers en mobiele telefoons gebruikt worden tegenwoordig, heeft een uitdaging als gevolg voor ontwerpers. Hoe maak je maximaal gebruik van de meest geavanceerde of moderne features op een systeem, zonder dat de gebruikers met oudere toestellen daar nadelen van ondervinden?
 
 Het idee van Progressive Enhancement is dat je aan de hand van wat voor toestel de gebruiker heeft een andere versie van je product toont.  
@@ -18,16 +16,3 @@ Foster Interactive. (2012, 9 maart). Progressive Enhancement - A Technique For B
 **Afbeelding**
 
 Foster, A. (2012). Progressive Enhancement - A Technique For Building Future Friendly Websites [Visualisatie]. https://fosterinteractive.com. Geraadpleegd van https://fosterinteractive.com/blog/progressive-enhancement-a-technique-for-building-future-friendly-websites  
-
-
-# Javascript Scope findings
-### Bronnenlijst
-
-# Javascript Context findings
-### Bronnenlijst
-
-# Javascript Closure findings
-### Bronnenlijst
-
-# Javascript Hoisting findings
-### Bronnenlijst
