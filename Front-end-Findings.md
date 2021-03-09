@@ -20,14 +20,14 @@ Foster Interactive. (2012, 9 maart). Progressive Enhancement - A Technique For B
 Foster, A. (2012). Progressive Enhancement - A Technique For Building Future Friendly Websites [Visualisatie]. https://fosterinteractive.com. Geraadpleegd van https://fosterinteractive.com/blog/progressive-enhancement-a-technique-for-building-future-friendly-websites  
 
 
-# Scope findings
+# Javascript Scope findings
 ### Bronnenlijst
 
-# Context findings
+# Javascript Context findings
 ### Bronnenlijst
 
-# Closure findings
+# Javascript Closure findings
 ### Bronnenlijst
 
-# Hoisting findings
+# Javascript Hoisting findings
 ### Bronnenlijst
