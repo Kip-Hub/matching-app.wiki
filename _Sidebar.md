@@ -20,6 +20,7 @@
 * [Peer review A1](https://github.com/Kip-Hub/matching-app/wiki/Peer-feedback-A1)
 * [Git strategy](https://github.com/Kip-Hub/matching-app/wiki/Git-strategy)
 * [Deploying documentation](https://github.com/Kip-Hub/matching-app/wiki/Deploying-documentation)
+* [MongoDB CRUD research](https://github.com/Kip-Hub/matching-app/wiki/MongoDB-CRUD-research)
 
 
 ## Back-end development
