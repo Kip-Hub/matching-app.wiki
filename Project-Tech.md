@@ -24,6 +24,7 @@ Uit eigen ervaring kan ik concluderen dat dit nogal wat frustratie op kan wekken
 - Er moet gefilterd kunnen worden op bijv. games/platform/rank etc.
 - Gebruikers moeten een profiel hebben, waarin ze hun voorkeuren kunnen aanpassen
 - Na het filteren moet een profiel met extra info van een gebruiker getoond worden (die voldoet aan de ingevulde filters)
+- Er moet een database zijn waarin de gebruikers, en hun data zijn opgeslagen
 
 ### Wireframes
 
