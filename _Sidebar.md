@@ -5,7 +5,7 @@
 * [Javascript Closures](https://github.com/Kip-Hub/matching-app/wiki/Javascript-closures-findings)
 * [Javascript Hoisting](https://github.com/Kip-Hub/matching-app/wiki/Javascript-hoisting-findings)   
 
-## Front-end development - Theory findings/codeplan
+## Front-end development - Chapter summaries/codeplan
 * [Chapter 4 - Data structures, objects and arrays](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-4-data-structures-objects-and-arrays)
 * [Chapter 13 - Javascript and the browser](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-13-javascript-and-the-browser)
 * [Chapter 14 - The document object model](https://github.com/Kip-Hub/matching-app/wiki/Front-end-development#chapter-14-the-document-object-model)
