@@ -2,13 +2,11 @@
 
 ## Concept
 
-Het concept waar ik aan zat te denken is een matching app waarmee je personen kunt vinden die dezelfde games spelen als jij. Voor veel games heb je vaak een team nodig van een x aantal personen (vaak 4 of 5). Als je met minder speelt krijg je altijd "randoms" in je team die:
+Het concept waar ik aan wil werken is een matching app waarmee je personen kunt vinden die dezelfde games spelen als jij, om samen met die mensen een team te vormen. Voor veel games heb je vaak een team nodig van een x aantal personen (vaak 4 of 5). Als je met minder speelt krijg je altijd "randoms" in je team die:
 - Er niks van bakken
 - Geen woord Engels/Nederlands spreken
 
-Wat voor de nodige frustratie zorgt.
-
-De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om zo'n team samen te stellen, met mensen die ook de app gebruiken.
+Uit eigen ervaring kan ik concluderen dat dit nogal wat frustratie op kan wekken, vandaar het idee om dit als concept uit te werken.
 
 ### Job stories
 
@@ -25,9 +23,9 @@ De app waar ik aan wil werken om dit op te lossen maakt het dus makkelijker om z
 
 ### Requirement list
 
-- Er moet gefilterd kunnen worden.
-- Gebruikers moeten een profiel hebben.
--
+- Er moet gefilterd kunnen worden op bijv. games/platform/rank etc.
+- Gebruikers moeten een profiel hebben, waarin ze hun voorkeuren kunnen aanpassen
+- Na het filteren moet een profiel met extra info van een gebruiker getoond worden (die voldoet aan de ingevulde filters)
 
 ### Wireframe
 
