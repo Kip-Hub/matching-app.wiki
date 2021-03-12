@@ -27,7 +27,16 @@ Uit eigen ervaring kan ik concluderen dat dit nogal wat frustratie op kan wekken
 - Gebruikers moeten een profiel hebben, waarin ze hun voorkeuren kunnen aanpassen
 - Na het filteren moet een profiel met extra info van een gebruiker getoond worden (die voldoet aan de ingevulde filters)
 
-### Wireframe
+### Wireframes
 
-Simpele wireframes van het filteren, en de een gevonden resultaat
-![](https://i.imgur.com/W2b0dwC.png)
+Home scherm
+![](https://i.imgur.com/QGYNuW8.jpg)
+
+Resultaten scherm
+![](https://i.imgur.com/QdIXQ4A.jpg)
+
+Profiel scherm
+![](https://i.imgur.com/6la6u8L.jpg)
+
+profiel wijzigen scherm
+![](https://i.imgur.com/36IXrbo.jpg)
