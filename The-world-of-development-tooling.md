@@ -1,6 +1,3 @@
-
-## The world of development tooling
-
 ### Text Editors Themes
 
 In de editor die ik gebruik (Visual Studio Code) zijn allerlei thema's te kiezen die moeten helpen bij het creeëren van een prettige werkomgeving.
