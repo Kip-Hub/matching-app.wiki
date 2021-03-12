@@ -1,5 +1,3 @@
-# **Week 1**
-
 ## Concept
 
 Het concept waar ik aan wil werken is een matching app waarmee je personen kunt vinden die dezelfde games spelen als jij, om samen met die mensen een team te vormen. Voor veel games heb je vaak een team nodig van een x aantal personen (vaak 4 of 5). Als je met minder speelt krijg je altijd "randoms" in je team die:
