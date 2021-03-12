@@ -15,9 +15,11 @@
 
 ## Project Tech
 * [Concept - Job stories, requirements & wireframe](https://github.com/Kip-Hub/matching-app/wiki/Project-Tech#week-1)
+* [Deskresearch](https://github.com/Kip-Hub/matching-app/wiki/Deskresearch)
 * [Development tooling research](https://github.com/Kip-Hub/matching-app/wiki/The-world-of-development-tooling#the-world-of-development-tooling)
 * [Peer review A1](https://github.com/Kip-Hub/matching-app/wiki/Peer-feedback-A1)
 * [Git strategy](https://github.com/Kip-Hub/matching-app/wiki/Git-strategy)
+
 
 ## Back-end development
 * [Templating engine research](https://github.com/Kip-Hub/matching-app/wiki/Back-end-development#week-2)
